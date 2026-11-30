@@ -2519,6 +2519,16 @@
       "bankalar": [
         "Hepsi"
       ]
+    },
+    {
+      "id": "rule-1796026024241",
+      "kayitTipi": "Giden Havale",
+      "direction": "cikis",
+      "keywords": "AKİF ÇINARLIDERE",
+      "sablonMetni": "C\t320.01.01.01.A314\t\t\tCari Hesaba\t{TUTAR}\n",
+      "bankalar": [
+        "Hepsi"
+      ]
     }
   ],
   "temalar": {
