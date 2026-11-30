@@ -2539,6 +2539,16 @@
       "bankalar": [
         "Hepsi"
       ]
+    },
+    {
+      "id": "rule-1796026052150",
+      "kayitTipi": "Giden Havale",
+      "direction": "cikis",
+      "keywords": "AHMET YILMAZ",
+      "sablonMetni": "C\t336.01.01.01.A37\t\t\tCari Hesaba\t{TUTAR}\n",
+      "bankalar": [
+        "Hepsi"
+      ]
     }
   ],
   "temalar": {
